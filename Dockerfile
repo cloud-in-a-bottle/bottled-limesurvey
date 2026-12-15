@@ -1,7 +1,7 @@
 # martialblog/limesurvey is the Docker image referenced by LimeSurvey's own
 # docs; it builds from the official github.com/LimeSurvey/LimeSurvey release
-# tags (this tag = LimeSurvey 7.9.0). Apache + PHP, runs as www-data on 8080.
-FROM docker.io/martialblog/limesurvey:7.9.0-261029-apache@sha256:eed076832dad0b73fb7e50f6943d0031964687bc9ac58830cdfb37f3494fb536
+# tags (this tag = LimeSurvey 7.13.0). Apache + PHP, runs as www-data on 8080.
+FROM docker.io/martialblog/limesurvey:7.13.0-261130-apache@sha256:ea9fe6403c5ee008ac874770ac11d2a54463d891de2a6dfcab93cf642cdd1e64
 
 USER root
 
